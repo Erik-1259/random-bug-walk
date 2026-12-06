@@ -26,7 +26,7 @@
     "@rbw/local-runner": "workspace:*",
     "@rbw/schema": "workspace:*",
     "@rbw/shapes": "workspace:*",
-    "tar-stream": "3.2.2"
+    "tar-stream": "3.3.0"
   },
   "devDependencies": {
     "@rbw/umami-driver": "workspace:*",

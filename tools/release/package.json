@@ -30,7 +30,7 @@
     "@rbw/umami-driver": "workspace:*",
     "@rbw/umami-fixture": "workspace:*",
     "@rbw/writer": "workspace:*",
-    "tar-stream": "3.2.2"
+    "tar-stream": "3.3.0"
   },
   "devDependencies": {
     "@types/node": "24.19.2",

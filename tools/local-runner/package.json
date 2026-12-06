@@ -20,7 +20,7 @@
     "runner": "node src/cli.ts"
   },
   "dependencies": {
-    "@electric-sql/pglite": "0.5.10",
+    "@electric-sql/pglite": "0.6.1",
     "@rbw/admission": "workspace:*",
     "@rbw/projection": "workspace:*",
     "@rbw/schema": "workspace:*",
@@ -31,10 +31,10 @@
     "@rbw/umami-fixture": "workspace:*",
     "@rbw/umami-fixture-rc1": "workspace:*",
     "@rbw/writer": "workspace:*",
-    "@vercel/sandbox": "3.8.0",
-    "axios": "1.20.0",
+    "@vercel/sandbox": "3.9.1",
+    "axios": "1.21.1",
     "diff": "9.0.0",
-    "tar-stream": "3.2.2"
+    "tar-stream": "3.3.0"
   },
   "devDependencies": {
     "@types/node": "24.19.2",
