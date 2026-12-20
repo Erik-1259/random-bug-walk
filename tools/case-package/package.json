@@ -28,7 +28,7 @@
     "@rbw/factory-contract": "workspace:*",
     "@rbw/projection": "workspace:*",
     "@rbw/schema": "workspace:*",
-    "fflate": "0.8.3"
+    "fflate": "0.8.4"
   },
   "devDependencies": {
     "@types/node": "24.19.2",
